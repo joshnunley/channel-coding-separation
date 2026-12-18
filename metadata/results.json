@@ -1,0 +1,82 @@
+{
+  "title": "Comparing finite channels by uniform message tests",
+  "short_title": "Channel comparison and one-shot separation",
+  "field": "Information theory",
+  "author": "Joshua Nunley",
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "status": "Research preprint. Substantial AI contribution including mathematical research and AI review. Independent human verification and peer review outstanding.",
+  "summary": "Optimal recovery of uniform labels can agree on two channels at every size while biased-prior transmission and correlated prediction separate. A subset channel gives an explicit logarithmic constant. A separate sharp comparison covers adaptive networks.",
+  "keywords": [
+    "channel comparison",
+    "one-shot channel coding",
+    "Shannon ordering",
+    "unequal message protection",
+    "joint source-channel coding",
+    "nonuniform prior",
+    "guessing probability",
+    "tensor contraction",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "results": [
+    {
+      "claim": "Equal optimal recovery for every uniform message count, biased success 3/5 and 1/2, credited benchmark 1/2.",
+      "lean": "lean/FourExample.lean",
+      "theorem": "Separation.Four.example_four"
+    },
+    {
+      "claim": "The worst exact-delivery ratio on at most N messages is asymptotic to log N divided by log log N.",
+      "lean": "lean/PredictionLimits.lean",
+      "theorem": "Separation.Prediction.prior_limit"
+    },
+    {
+      "claim": "Equivalent profiles and an explicit logarithmic prediction gap witnessed by a normalized joint law.",
+      "lean": "lean/GainBounds.lean",
+      "theorem": "Separation.Lists.separation"
+    },
+    {
+      "claim": "The optimal prediction ratio with the reporting channel fixed, divided by log N, tends to 1/(2 sqrt(pi)).",
+      "lean": "lean/PredictionLimits.lean",
+      "theorem": "Separation.Prediction.list_limit"
+    },
+    {
+      "claim": "Uniform dominance gives logarithmic prediction loss, with lower coefficient 1/(2 sqrt(pi)) and upper coefficient 1/2 for unrestricted pairs.",
+      "lean": "lean/PredictionSup.lean",
+      "theorem": "Separation.Prediction.global_bounds"
+    },
+    {
+      "claim": "Nonnegative single-call prices multiply over scheduled adaptive teams.",
+      "lean": "lean/TeamTransfer.lean",
+      "theorem": "Separation.Causal.transfer"
+    },
+    {
+      "claim": "Noiseless benchmark sandwich and normalization for causal histories.",
+      "lean": "lean/Scheduled.lean",
+      "theorem": "Separation.Causal.probabilistic"
+    },
+    {
+      "claim": "The worst one-call ratio to the credited noiseless benchmark, divided by log N, tends to one half.",
+      "lean": "lean/SingleLimit.lean",
+      "theorem": "Separation.Prediction.single_limit"
+    },
+    {
+      "claim": "A triangular recurrence computes the reporting probabilities with square roots alone.",
+      "lean": "lean/RadicalMass.lean",
+      "theorem": "Separation.Lists.triangular"
+    }
+  ],
+  "scope": "Finite classical channels and nonnegative rewards, with unrestricted deterministic local maps. The limit for the fixed subset channel does not determine the sharp constant over all pairs. No claim of a polynomial-size channel representation or priority.",
+  "entry_points": {
+    "manuscript": "paper/paper.md",
+    "pdf": "paper/paper.pdf",
+    "verification": "VERIFY.md",
+    "ai_disclosure": "AI_USE.md",
+    "audit": "evidence/lean.log",
+    "examples": "evidence/examples.log"
+  },
+  "repository": "https://github.com/joshnunley/channel-coding-separation",
+  "version_url": "https://github.com/joshnunley/channel-coding-separation/tree/v0.1.0",
+  "paper_url": "https://github.com/joshnunley/channel-coding-separation/blob/v0.1.0/paper/paper.pdf",
+  "review_url": "https://github.com/joshnunley/channel-coding-separation/blob/v0.1.0/AI_USE.md"
+}

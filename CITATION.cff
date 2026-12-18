@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Cite the preprint with its version. See AI_USE.md for contributions and review status."
+type: software
+title: "Comparing finite channels by uniform message tests (proofs and reproducibility files)"
+authors:
+- family-names: Nunley
+  given-names: Joshua
+version: 0.1.0
+date-released: '2026-12-18'
+repository-code: https://github.com/joshnunley/channel-coding-separation
+keywords:
+- "channel comparison"
+- "one-shot channel coding"
+- "Shannon ordering"
+- "unequal message protection"
+- "joint source-channel coding"
+- "nonuniform prior"
+- "guessing probability"
+- "tensor contraction"
+- "Lean 4"
+- "Mathlib"
+preferred-citation:
+  type: unpublished
+  title: "Comparing finite channels by uniform message tests"
+  authors:
+  - family-names: Nunley
+    given-names: Joshua
+  year: 2026
+  version: 0.1.0
+  notes: "Research preprint with substantial AI assistance. See AI_USE.md."
+  url: https://github.com/joshnunley/channel-coding-separation/blob/v0.1.0/paper/paper.pdf

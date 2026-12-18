@@ -1,0 +1,536 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Envelope.lean
+'Separation.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.cover_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.score_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.gain_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.cover_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.rest_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RootIntegral.lean
+'Separation.Lists.integrable_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.integral_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bits.lean
+'Separation.Graph.touches_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.touches_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.touches_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.hit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.coin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.miss_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Choices.lean
+'Separation.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.vanished' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.gain_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.unique_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LogSlope.lean
+'Separation.slope_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.slope_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.log_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Residual.lean
+'Separation.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.peeled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Graphs.lean
+'Separation.Graph.law_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.law_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.edges_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.mean_bitset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.mean_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.mean_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Potential.lean
+'Separation.Blocks.at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.primitive_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.potential_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.potential_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Harmonic.lean
+'Separation.h_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.zero_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.gain_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Deviation.lean
+'Separation.Graph.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.coeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.bad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.chernoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.hit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.first_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Allocation.lean
+'Separation.Blocks.spacing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.sum_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Prefix.lean
+'Separation.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.increment_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AllSets.lean
+'Separation.Graph.failures_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.empty_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.total_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.exp_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Geometric.lean
+'Separation.gain_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.geometric_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.geometric_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LogFactor.lean
+'Separation.log_sqrt_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.increment_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Dense.lean
+'Separation.Graph.edge_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Graph.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Link.lean
+'Separation.credit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.clear_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.use_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.clear_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.adapted_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.width_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.one_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sizes.lean
+'Separation.Blocks.height_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.K_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.K_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.K_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.size_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.size_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.size_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.size_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Interpretation.lean
+'Separation.credit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.credit_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.clear_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.use_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Shift.lean
+'Separation.shift_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.one_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TreeSizes.lean
+'Separation.Tree.b_zero' depends on axioms: [propext]
+'Separation.Tree.a_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.b_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.b_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.a_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.a_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.b_step' depends on axioms: [propext]
+'Separation.Tree.a_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.b_mono' depends on axioms: [propext]
+'Separation.Tree.a_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.a_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.b_dvd' depends on axioms: [propext]
+'Separation.Tree.cut_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.prefix_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.tree_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Width.lean
+'Separation.Blocks.size_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.count_hi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.each_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multilinear.lean
+'Separation.mix_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.update_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.iterate_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TreeLaw.lean
+'Separation.Tree.grad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.law_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.law_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.grad_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.grad_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.expected_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Parameters.lean
+'Separation.Blocks.rate_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.inverse_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.base_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.good_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Network.lean
+'Separation.overhead_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TreeProfile.lean
+'Separation.Tree.curve_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.curve_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.curve_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.offset_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.line_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.line_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Assembly.lean
+'Separation.Blocks.valid_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.valid_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.amount_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.entry_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.entry_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.entry_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.row_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Domination.lean
+'Separation.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.nonneg_payoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.pair_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Histories.lean
+'Separation.evaluate_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.contraction_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.contraction_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Uniform.lean
+'Separation.Tree.code_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.same_of_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.count_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Coverage.lean
+'Separation.Blocks.split_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.reward_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.amount_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Universal.lean
+'Separation.finite_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.finite_adapters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.universal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.universal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ancestors.lean
+'Separation.Tree.test_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.valid_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.forward_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.best_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FourPrices.lean
+'Separation.Four.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Order.lean
+'Separation.Tree.simulate_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.order_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.order_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Priors.lean
+'Separation.Prior.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.success_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.one_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.outside_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Price.lean
+'Separation.Blocks.unit_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.unit_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.best_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.list_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Optima.lean
+'Separation.maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Descendants.lean
+'Separation.Tree.low_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.low_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.density_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.density_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.valid_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FourCodes.lean
+'Separation.Four.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cells.lean
+'Separation.Prior.mod_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.atom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.cell_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.cold_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Replacement.lean
+'Separation.Prior.trial_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Erasure.lean
+'Separation.Blocks.row_amount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.channel_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.channel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.erasure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.task_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalPolicies.lean
+'Separation.Causal.policies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.past' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BackUpper.lean
+'Separation.Tree.scaled_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.back_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.back_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Plateau.lean
+'Separation.Prior.cold_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.height_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.valid_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.scale_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.plateau_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RootCells.lean
+'Separation.Lists.cells_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.hill_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.above_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bundles.lean
+'Separation.Prior.restrict_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Benchmark.lean
+'Separation.Blocks.task_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.task_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.credit_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rewire.lean
+'Separation.Causal.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.rewire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Refine.lean
+'Separation.Tree.twice_mod' depends on axioms: [propext, Quot.sound]
+'Separation.Tree.refine_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.partial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.refine_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EqualCells.lean
+'Separation.Prior.cells_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RootProfile.lean
+'Separation.Lists.tangent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.cells_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Weights.lean
+'Separation.Prior.mark_id' depends on axioms: [propext]
+'Separation.Prior.locate_id' depends on axioms: [propext]
+'Separation.Prior.first_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.piece_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.groups_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Direct.lean
+'Separation.Blocks.block_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.direct_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiberSum.lean
+'Separation.Causal.fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Coincide.lean
+'Separation.Tree.leaves_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.best_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SubsetLaw.lean
+'Separation.Lists.any_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.all_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PriorUpper.lean
+'Separation.Prior.next_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.prior_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Scales.lean
+'Separation.Prior.Setup.r_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.M_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.K_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.L_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.K_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.K_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.ratio_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.total_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.law_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.law_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharpness.lean
+'Separation.Blocks.normalization_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.game_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.normalized_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Blocks.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HistoryLaw.lean
+'Separation.Causal.path_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.normalized_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bias.lean
+'Separation.Tree.bump_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.test_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.compare_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.every_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MixtureMass.lean
+'Separation.Lists.raw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.hit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SortWeights.lean
+'Separation.Prior.arrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.padded_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.padded_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TwoWays.lean
+'Separation.Prior.Setup.show_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.hide_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.hide_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.hide_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.show_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.show_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Leading.lean
+'Separation.bound_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.attained_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.leading_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NarrowLinks.lean
+'Separation.Causal.compress_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.lift_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Guessing.lean
+'Separation.Tree.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Tree.alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SubsetProfile.lean
+'Separation.Lists.report_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.equal_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Messages.lean
+'Separation.Prior.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.messages' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Birth.lean
+'Separation.Prior.Setup.some_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.at_birth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.born' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.p_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.budget_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.prior_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.prior_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.paid_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TeamOptimum.lean
+'Separation.Causal.optimum_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ListEnergy.lean
+'Separation.Lists.reward_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.list_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MarkedSets.lean
+'Separation.Lists.move_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.absorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GeometricCost.lean
+'Separation.Prior.Setup.born_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.one_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Scheduled.lean
+'Separation.Causal.price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.scheduled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.probabilistic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ListScore.lean
+'Separation.Lists.direct_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.list_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SubsetMoments.lean
+'Separation.Lists.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ListSymmetry.lean
+'Separation.Lists.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.averaged_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.averaged_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LateCost.lean
+'Separation.Prior.Setup.term_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.fine_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.fine_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.all_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MeanRoot.lean
+'Separation.Lists.near_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BlockLists.lean
+'Separation.Lists.blocks' depends on axioms: [propext, Quot.sound]
+'Separation.Lists.block_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PriceCap.lean
+'Separation.Prior.Setup.coarse_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.atom_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GainKernel.lean
+'Separation.Lists.gain_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.center_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ListPrice.lean
+'Separation.Lists.marked_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PriorLower.lean
+'Separation.Prior.Setup.cap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.change_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.paid_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Setup.prior_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Window.lean
+'Separation.Lists.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking IteratedLog.lean
+'Separation.Prior.Large.a_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.w_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.w_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.N_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.t_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.small_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.scale_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.t_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GainBounds.lean
+'Separation.Lists.gain_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChooseUpper.lean
+'Separation.Prior.Large.choose_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.choose_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ListUpper.lean
+'Separation.Lists.report_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.gain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChooseLower.lean
+'Separation.Prior.Large.t_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.cap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.Large.choose_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Prediction.lean
+'Separation.Prediction.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.exact_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.best_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RadicalMass.lean
+'Separation.Lists.contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Lists.gain_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TeamTransfer.lean
+'Separation.Causal.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Causal.lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PriorLimit.lean
+'Separation.Prior.explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prior.leading_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FourPrior.lean
+'Separation.Four.prior_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Four.W_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Four.V_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PriceRatio.lean
+'Separation.Prediction.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.list_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.from_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PredictionSup.lean
+'Separation.Prediction.list_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.global_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PriorSup.lean
+'Separation.Prediction.prior_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PredictionLimits.lean
+'Separation.Prediction.prior_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.list_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SinglePrice.lean
+'Separation.Prediction.benchmark_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.benchmark_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BenchmarkOrder.lean
+'Separation.Prediction.benchmark_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SingleLimit.lean
+'Separation.Prediction.single_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Separation.Prediction.single_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FourExample.lean
+'Separation.Four.example_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 107 modules and 427 axiom reports.
